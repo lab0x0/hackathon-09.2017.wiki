@@ -8,5 +8,6 @@ Regularly check this page for updates on new project ideas and the teams behind 
 > - What are the strengths of the current team?  
 > - How many more people do you need?  
 > - If you need more people, please describe what kind of skills you are looking for.  
+> - Who should interested people approach to join your team (name, appearance)?  
 
 ***
