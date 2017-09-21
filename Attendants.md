@@ -1,4 +1,4 @@
-In the days up to the event, we asked people to introduce themselves. We are now posting the introductions here so everyone has an easier time finding the right project.
+In the days up to the event, we asked people to introduce themselves. We are now posting the introductions here so everyone has an easier time finding the right project. It might be useful to use your browser's search to find keywords you're interested in.
 
 Feel free to add your information using the following template:  
 `— Who are you, how can we recognize you tonight, and what can you do?`  
