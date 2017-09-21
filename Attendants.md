@@ -6,4 +6,5 @@ Feel free to add your information using the following template:
 `— Would you rather join a team, or find members for your idea?`  
 `- Which days will you be participating (Saturday, Sunday)?`  
 
-** Responses **
+## Responses
+
