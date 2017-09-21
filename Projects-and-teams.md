@@ -5,6 +5,7 @@ Regularly check this page for updates on new project ideas and the teams behind 
 
 > Please briefly describe your project.  
 > How many people are planning to work on this project?  
+> What are the strengths of the current team?  
 > How many more people do you need?  
 > If you need more people, please describe what kind of skills you are looking for.  
 
