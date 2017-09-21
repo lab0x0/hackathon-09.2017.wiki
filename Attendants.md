@@ -57,12 +57,12 @@ Feel free to add your information using the following template:
 
 ***
 
-> Hi I am Tejs from Denmark 
-> I don’t know what my role in a team will be
-> I am studding product development (physical product) so I am into design and managemt. 
-> I want to join a project
-> And I don’t have a team
-> I will be there all 3 days
+> Hi I am Tejs from Denmark  
+> I don’t know what my role in a team will be  
+> I am studding product development (physical product) so I am into design and managemt.  
+> I want to join a project  
+> And I don’t have a team  
+> I will be there all 3 days  
 
 *** 
 
