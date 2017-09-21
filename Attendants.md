@@ -91,14 +91,14 @@ Feel free to add your information using the following template:
 
 ***
 
-> hi, my name is “Many”
-> I use C++ & LUA, having strong ablity in developing “cross platform software”.
-> We developed “PhonexCreate” System( www.phoenixcreate.org ) which help people to 
-> develop cross platform “Apps Servers” on different devices by Lua. 
+> hi, my name is “Many”  
+> I use C++ & LUA, having strong ablity in developing “cross platform software”.  
+> We developed “PhonexCreate” System( www.phoenixcreate.org ) which help people to  
+> develop cross platform “Apps Servers” on different devices by Lua.  
 > We developed “PhoneixFrame” Robots based on Arduino and Raspberry(or any phone device, 
-> like Android and iOS)
-> By Phoenix, you can develop your “Robots, APPs, servers” quickly, upload your project
-> by wifi(No wire), put more your energy on your ideals.
+> like Android and iOS)  
+> By Phoenix, you can develop your “Robots, APPs, servers” quickly, upload your project  
+> by wifi(No wire), put more your energy on your ideals.  
 
 ***
 
