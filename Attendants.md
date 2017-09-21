@@ -54,3 +54,49 @@ Feel free to add your information using the following template:
 > 5. I plan to participate in Sat and Sun
 
 ***
+
+> Hi I am Tejs from Denmark 
+> I don’t know what my role in a team will be
+> I am studding product development (physical product) so I am into design and managemt. 
+> I want to join a project
+> And I don’t have a team
+> I will be there all 3 days
+
+*** 
+
+> Hi!
+> I’m Matiss and i do Product Development
+> I am a hardware and product designer, as well as i do project management. 
+> Yes i would like to join team, i dont have any team, nor yet ideas.
+> I am ready participate for all 3 days and this would be my 2.hackathon.
+
+*** 
+
+> 1、I’m Mike, a software engineer. 
+> 2、I have several years of experience on web and server side development. I can do project manager too.
+> 3、I take part in @atomman and @Terry’s Duo project. 
+> 4、I am with Terry’s team, but I’m also ok to join some other teams if needed.
+> 5、Can participate last two days.
+
+***
+
+> Hi, I’m Laurent 
+> I just start a company in Shenzhen, 
+> I’m an hardware guy,  
+> I don’t know what can be my role in a team,
+> I want to join somebody project
+> I will stay all week end
+
+***
+
+> hi, my name is “Many”
+> I use C++ & LUA, having strong ablity in developing “cross platform software”.
+> We developed “PhonexCreate” System( www.phoenixcreate.org ) which help people to 
+> develop cross platform “Apps Servers” on different devices by Lua. 
+> We developed “PhoneixFrame” Robots based on Arduino and Raspberry(or any phone device, 
+> like Android and iOS)
+> By Phoenix, you can develop your “Robots, APPs, servers” quickly, upload your project
+> by wifi(No wire), put more your energy on your ideals.
+
+***
+
