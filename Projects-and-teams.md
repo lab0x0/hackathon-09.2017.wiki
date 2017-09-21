@@ -1,0 +1,1 @@
+This is a description of the project ideas for the event and their participants.
