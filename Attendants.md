@@ -74,11 +74,11 @@ Feel free to add your information using the following template:
 
 *** 
 
-> 1、I’m Mike, a software engineer. 
-> 2、I have several years of experience on web and server side development. I can do project manager too.
-> 3、I take part in @atomman and @Terry’s Duo project. 
-> 4、I am with Terry’s team, but I’m also ok to join some other teams if needed.
-> 5、Can participate last two days.
+> 1、I’m Mike, a software engineer.  
+> 2、I have several years of experience on web and server side development. I can do project manager too.  
+> 3、I take part in @atomman and @Terry’s Duo project.   
+> 4、I am with Terry’s team, but I’m also ok to join some other teams if needed.  
+> 5、Can participate last two days.  
 
 ***
 
