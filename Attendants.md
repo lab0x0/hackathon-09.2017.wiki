@@ -82,12 +82,12 @@ Feel free to add your information using the following template:
 
 ***
 
-> Hi, I’m Laurent 
-> I just start a company in Shenzhen, 
-> I’m an hardware guy,  
-> I don’t know what can be my role in a team,
-> I want to join somebody project
-> I will stay all week end
+> Hi, I’m Laurent   
+> I just start a company in Shenzhen,  
+> I’m an hardware guy,   
+> I don’t know what can be my role in a team,  
+> I want to join somebody project  
+> I will stay all week end  
 
 ***
 
