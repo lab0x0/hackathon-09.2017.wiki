@@ -5,6 +5,7 @@ Feel free to add your information using the following template:
 `- How do you see your role in a team project during the hackathon (ex: software, designer, hardware)?`  
 `— Would you rather join a team, or find members for your idea?`  
 `— What kind of project ideas or areas of interest you would like to work on during the event?`  
+`— Do you already have a team?`  
 `- Which days will you be participating (Saturday, Sunday)?`  
 
 ## Responses
