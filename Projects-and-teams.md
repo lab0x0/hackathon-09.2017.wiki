@@ -46,3 +46,16 @@ Need Django programmer for server side, and ESP8266 programmer with Arduino IDE.
 
 People: **danfei**, 
  
+### Project: A Prism with Bluetooth Speaker
+
+People: **Laurent**
+
+### Project IoT: Alexa IoT
+
+People: **Alex**
+
+### Project IoT: A Modem Emulator for a Win95 machine to connect to modern internet
+
+People: **Alex**
+
+
