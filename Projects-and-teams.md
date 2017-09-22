@@ -32,7 +32,7 @@ People: **Atommann(Leader)**, Mike, Tony Wang, Terry Ouyang
 
 ### Project: A DIY Keyboard
 
-I'm trying to make my own keyboard with my self-customized key map.
+I'm trying to make my own keyboard with my self-customized key map. I have designed the software and the hardware myself, and it's not yet finished.
 
 People: **Rafael Li**,
 
