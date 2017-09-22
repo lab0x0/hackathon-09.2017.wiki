@@ -38,5 +38,11 @@ Right now I want to write a key logger for it. The MCU is STM32.
 
 People: **Rafael Li**,
 
+### Project: Smart Air Refresher
 
+I have this air refresher which can help refresh the air in the room when CO2 is too high. I have design a PCB with ESP8266 to replace the original one, enabling it's capability to connect to the server, so I can monitor it from a web site.
+
+Need Django programmer for server side, and ESP8266 programmer with Arduino IDE.
+
+People: **danfei**, 
  
