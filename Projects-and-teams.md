@@ -34,6 +34,8 @@ People: **Atommann(Leader)**, Mike, Tony Wang, Terry Ouyang
 
 I'm trying to make my own keyboard with my self-customized key map. I have designed the software and the hardware myself, and it's not yet finished.
 
+Right now I want to write a key logger for it. The MCU is STM32.
+
 People: **Rafael Li**,
 
 
