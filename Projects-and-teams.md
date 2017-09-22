@@ -12,12 +12,20 @@ Regularly check this page for updates on new project ideas and the teams behind 
 
 ***
 
-### Project: Lab Zero introductor. 
+### Project: Lab Zero Introductor. 
 
 It's a wechat mini app, which is BLE beacon base. 
+
 I proposed a introductor device base on BLE beacon. With wechat mini app, the visitors or the fresh members can know Lab Zero better.
 
 3 people in this team for now, we are open to anyone who want to join us.
 
+People: **Arron Xu(Leader)**, 杨城, Michael Xie
 
+### Project: Duo
 
+The goal of this project is to read the data from the electricity meter in SZDIY Hackspace and send the data to a server, so we can know how much energy we use every day. 
+
+Now we have a server side with Django, web frontend interface, and a Raspberry Pi node(later to esp8266).
+
+People: **Atommann(Leader)**, Mike, Tony Wang, Terry Ouyang
