@@ -101,13 +101,13 @@ Feel free to add your information using the following template:
 > by wifi(No wire), put more your energy on your ideals.  
 
 ***
+
 Hi hackers!
 I am Janis from Latvia. I do a bit of everything, but nothing exceptionally well :)
 I have worked with arduinos quite a lot, including software and hardware - controlling and reading anything conductive. 
 Software wise - i've done a bunch of classic web programming - front and back, also some object-oriented ones including C, C++, VB, python.
 Hardware wise - the part that gives me most pleasure - mechanics, mechatronics, latches, levers, triggers and traps :)
 Id love to learn more and fill the gaps, so I'll annoy you with lots of dumb questions.
-
 
 ***
 
