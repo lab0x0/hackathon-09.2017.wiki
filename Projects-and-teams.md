@@ -11,3 +11,13 @@ Regularly check this page for updates on new project ideas and the teams behind 
 > - Who should interested people approach to join your team (name, appearance)?  
 
 ***
+
+### Project: Lab Zero introductor. 
+
+It's a wechat mini app, which is BLE beacon base. 
+I proposed a introductor device base on BLE beacon. With wechat mini app, the visitors or the fresh members can know Lab Zero better.
+
+3 people in this team for now, we are open to anyone who want to join us.
+
+
+
