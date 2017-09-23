@@ -28,7 +28,7 @@ The goal of this project is to read the data from the electricity meter in SZDIY
 
 Now we have a server side with Django, web frontend interface, and a Raspberry Pi node(later to esp8266).
 
-People: **Atommann(Leader)**, Mike, Tony Wang, Terry Ouyang
+People: **Atommann(Leader)**, Kevin, Tony Wang, Terry Ouyang
 
 ### Project: A DIY Keyboard
 
