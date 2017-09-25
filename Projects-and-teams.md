@@ -46,7 +46,7 @@ Need Django programmer for server side, and ESP8266 programmer with Arduino IDE.
 
 People: **danfei**, 
  
-### Project IoT: Alexa Switch
+### Project: Alexa Switch
 
 4 channel light switch with voice control.
 
