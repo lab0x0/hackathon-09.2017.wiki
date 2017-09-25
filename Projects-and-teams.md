@@ -36,7 +36,7 @@ I'm trying to make my own keyboard with my self-customized key map. I have desig
 
 Right now I want to write a key logger for it. The MCU is STM32.
 
-People: **Rafael Li**,
+People: **Rafael Li**, Matiss Zarins
 
 ### Project: Smart Air Refresher
 
@@ -52,4 +52,4 @@ People: **danfei**,
 
 Need ESP8266 programmer, hardware guy.
 
-People: **Alex**
+People: **Alex**, Tejis Dupont, Janis Selis
